@@ -1,0 +1,1 @@
+http://www.qbic.riken.jp/mbd/Python_Lecture.html
